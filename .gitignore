@@ -1,0 +1,14 @@
+node_modules
+dist
+dist-ssr
+*.local
+logs
+*.log
+.DS_Store
+.vscode/*
+!.vscode/extensions.json
+.idea
+
+# Cloudflare / Wrangler
+.wrangler
+.dev.vars
