@@ -1,0 +1,10 @@
+{
+  "name": "deux-verites",
+  "main": "serveur/index.js",
+  "compatibility_date": "2025-09-01",
+  // Le site (dossier dist, fabriqué par "npm run build") est servi par Cloudflare...
+  "assets": { "directory": "./dist" },
+  // ...et chaque salon de jeu est un "Durable Object" (une petite boîte qui garde l'état du salon).
+  "durable_objects": { "bindings": [{ "name": "SALON", "class_name": "Salon" }] },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["Salon"] }]
+}
